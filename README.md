@@ -1,7 +1,7 @@
 # DSA 2050A — Week 9: Model Selection and Defensible Evaluation
 
 **Group name/number:** Group 7
-**Members and student IDs:** Mark Mayana - 669482, Lesala Monaheng - , Nicholas Wanjiku - , 
+**Members and student IDs:** Mark Mayana - 669482, Lesala Monaheng - 669218 , Nicholas Wanjiku - , 
 **Submission:** One shared GitHub repository link per group  
 **Course:** DSA 2050A Data Science Methodology  
 **Week:** 9
